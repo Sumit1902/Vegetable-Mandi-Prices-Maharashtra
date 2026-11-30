@@ -56,4 +56,4 @@ Tomato also recorded an average of ₹2,586 per quintal in August 2025 following
 
 ## Source
 
-Daily Market Prices of Commodity India.[https://www.kaggle.com/datasets/khandelwalmanas/daily-commodity-prices-india]
+Source links: [Daily Market Prices of Commodity India.](https://www.kaggle.com/datasets/khandelwalmanas/daily-commodity-prices-india)
