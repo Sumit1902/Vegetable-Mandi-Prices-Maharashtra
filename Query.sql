@@ -8,19 +8,20 @@ GO
 
 -- Data Cleaning for Filtering the Needed Records
 
--- Data
-DELETE FROM [dbo].[Prices_2024]
+-- Data Validation for retrival of Outliers
+SELECT FROM [dbo].[Prices_2024]
 WHERE TRIM(State) != 'Maharashtra' 
    OR State IS NULL
    OR TRIM(Commodity) NOT IN ('Tomato', 'Onion') 
    OR Commodity IS NULL;
 
-DELETE FROM [dbo].[Prices_2025]
+SELECT FROM [dbo].[Prices_2025]
 WHERE TRIM(State) != 'Maharashtra' 
    OR State IS NULL
    OR TRIM(Commodity) NOT IN ('Tomato', 'Onion') 
    OR Commodity IS NULL;
 
+-- Removing Outliers after verification
 DELETE FROM [dbo].[Prices_2024]
 WHERE TRIM(State) != 'Maharashtra' 
    OR State IS NULL
